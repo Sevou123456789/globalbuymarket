@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="اشتراكات التطبيقات والخدمات الرقمية - GlobalBuy Market">
+<title>اشتراكات التطبيقات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>اشتراكات التطبيقات والخدمات الرقمية</h1>
+  <a href="contact.html" class="btn">اطلب عبر واتساب</a>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="import.html">الاستيراد</a></li>
+    <li><a href="subscriptions.html">اشتراكات التطبيقات</a></li>
+    <li><a href="contact.html">اتصل بنا</a></li>
+  </ul>
+</nav>
+<main>
+<section>
+  <h2>خدماتنا الرقمية</h2>
+  <p>نوفر لعملائنا اشتراكات أصلية للتطبيقات والخدمات الرقمية بأسعار مناسبة، مع تفعيل سريع ودعم عبر واتساب.</p>
+  <ul>
+    <li>Netflix</li>
+    <li>Spotify</li>
+    <li>YouTube Premium</li>
+    <li>Canva</li>
+    <li>ChatGPT</li>
+    <li>تطبيقات وخدمات رقمية أخرى</li>
+  </ul>
+</section>
+</main>
+<footer>
+<p>واتساب: +222 42367192 | GlobalBuy Market</p>
+</footer>
+</body>
+</html>

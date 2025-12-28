@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="تواصل معنا عبر واتساب - GlobalBuy Market">
+<title>اتصل بنا</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>اتصل بنا</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="import.html">الاستيراد</a></li>
+    <li><a href="subscriptions.html">اشتراكات التطبيقات</a></li>
+    <li><a href="contact.html">اتصل بنا</a></li>
+  </ul>
+</nav>
+<main>
+<section>
+  <h2>طرق التواصل</h2>
+  <p>يمكنك التواصل معنا مباشرة عبر واتساب للحصول على منتجاتك أو اشتراكاتك الرقمية:</p>
+  <a href="https://wa.me/22242367192" class="btn">واتساب: +222 42367192</a>
+</section>
+</main>
+<footer>
+<p>GlobalBuy Market | جميع الحقوق محفوظة</p>
+</footer>
+</body>
+</html>

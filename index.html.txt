@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GlobalBuy Market - متجر إلكتروني للاستيراد والشحن واشتراكات التطبيقات">
+<title>GlobalBuy Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>GlobalBuy Market</h1>
+  <p>متجرك الموثوق للاستيراد، الشحن، واشتراكات التطبيقات</p>
+  <a href="contact.html" class="btn">اطلب عبر واتساب</a>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="import.html">الاستيراد</a></li>
+    <li><a href="subscriptions.html">اشتراكات التطبيقات</a></li>
+    <li><a href="contact.html">اتصل بنا</a></li>
+  </ul>
+</nav>
+<main>
+<section>
+  <h2>من نحن</h2>
+  <p>GlobalBuy Market هو متجر إلكتروني متخصص في التجارة الإلكترونية، الاستيراد، والتوريد. نساعد عملاءنا على شراء المنتجات من المواقع العالمية وشحنها إليهم، كما نوفّر اشتراكات أصلية للتطبيقات والخدمات الرقمية بأسعار مناسبة ودعم مباشر.</p>
+</section>
+<section>
+  <h2>خدماتنا</h2>
+  <ul>
+    <li>الاستيراد من Amazon – Shein – Alibaba وغيرها</li>
+    <li>الشحن والتوصيل</li>
+    <li>التوريد حسب الطلب</li>
+    <li>بيع اشتراكات التطبيقات والخدمات الرقمية</li>
+    <li>دعم سريع عبر واتساب</li>
+  </ul>
+</section>
+</main>
+<footer>
+<p>واتساب: +222 42367192 | GlobalBuy Market</p>
+</footer>
+</body>
+</html>

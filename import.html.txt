@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="الاستيراد من Amazon وShein وAlibaba - GlobalBuy Market">
+<title>الاستيراد من المواقع العالمية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>الاستيراد من المواقع العالمية</h1>
+  <a href="contact.html" class="btn">اطلب عبر واتساب</a>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="import.html">الاستيراد</a></li>
+    <li><a href="subscriptions.html">اشتراكات التطبيقات</a></li>
+    <li><a href="contact.html">اتصل بنا</a></li>
+  </ul>
+</nav>
+<main>
+<section>
+  <h2>خدمات الاستيراد</h2>
+  <p>نقوم بشراء المنتجات من أشهر المتاجر العالمية مثل Amazon، Shein، وAlibaba وشحنها مباشرة إلى عملائنا بسرعة وأمان.</p>
+</section>
+</main>
+<footer>
+<p>واتساب: +222 42367192 | GlobalBuy Market</p>
+</footer>
+</body>
+</html>
